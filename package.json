@@ -49,7 +49,7 @@
     "mini-css-extract-plugin": "^2.10.2",
     "perfectionist": "^2.4.0",
     "postcss": "^8.5.33",
-    "postcss-loader": "^8.2.1",
+    "postcss-loader": "^8.2.2",
     "prettier": "^3.10.1",
     "remove-files-webpack-plugin": "^1.5.0",
     "rimraf": "^6.1.4",
