@@ -33,7 +33,7 @@
   "devDependencies": {
     "@babel/core": "7.29.7",
     "@babel/preset-env": "7.29.7",
-    "@sequencemedia/eslint-config-standard": "0.4.13",
+    "@sequencemedia/eslint-config-standard": "0.4.14",
     "autoprefixer": "^10.7.1",
     "babel-loader": "^10.1.1",
     "babel-plugin-minify-dead-code-elimination": "^0.5.2",
